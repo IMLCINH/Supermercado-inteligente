@@ -1,6 +1,6 @@
 # 🛒 Supermercado Inteligente
 
-Proyecto creado por [IVÁN MARTÍN]
+Proyecto creado por IVÁN MARTÍN
 
 Un supermercado estaba perdiendo dinero y no sabía por qué.
 Con Python, SQL y Machine Learning descubrí el problema y la solución.
